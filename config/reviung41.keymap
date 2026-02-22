@@ -1,0 +1,44 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        Main {
+            bindings = <
+&mt LEFT_GUI RBKT          &kp Q  &kp W  &kp E      &kp R            &kp T               &kp Y  &kp U                 &kp I         &kp O    &kp P     &mt RIGHT_GUI LBKT
+&mt LCTRL GRAVE            &kp A  &kp S  &kp D      &kp F            &kp G               &kp H  &kp J                 &kp K         &kp L    &kp SEMI  &mt RCTRL SQT
+&mt LALT NON_US_BACKSLASH  &kp Z  &kp X  &kp C      &kp V            &kp B               &kp N  &kp M                 &kp COMMA     &kp DOT  &kp FSLH  &mt RALT MINUS
+                                         &lt 2 TAB  &mt LSHFT SPACE         &lt 1 ENTER         &mt RSHIFT BACKSPACE  &lt 2 ESCAPE
+            >;
+        };
+
+        Lower {
+            bindings = <
+&kp LGUI   &kp F1  &kp F2   &kp F3     &kp F4                &kp CAPS                 &kp EXCL   &kp AT_SIGN                &kp HASH      &kp DOLLAR            &kp PERCENT            &kp RGUI
+&kp LCTRL  &kp F5  &kp F6   &kp F7     &kp F8                &kp C_MENU               &kp CARET  &kp AMPERSAND              &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp RCTRL
+&kp LALT   &kp F9  &kp F10  &kp F11    &kp F12               &trans                   &trans     &trans                     &trans        &trans                &trans                 &kp RALT
+                            &lt 2 TAB  &mt LEFT_SHIFT SPACE              &lt 1 ENTER             &mt RIGHT_SHIFT BACKSPACE  &lt 2 DEL
+            >;
+        };
+
+        Raise {
+            bindings = <
+&trans  &kp STAR  &kp N7  &kp N8  &kp N9  &kp PLUS           &trans    &kp HOME  &none          &kp LGUI   &kp C_VOLUME_UP    &trans
+&trans  &kp FSLH  &kp N4  &kp N5  &kp N6  &kp MINUS          &kp LEFT  &kp DOWN  &kp UP         &kp RIGHT  &kp C_VOLUME_DOWN  &trans
+&trans  &kp N0    &kp N1  &kp N2  &kp N3  &kp DOT            &trans    &kp END   &kp LG(LSHFT)  &kp LGUI   &kp K_MUTE         &trans
+                          &trans  &trans             &trans            &trans    &trans
+            >;
+        };
+
+        layer_3 {
+            bindings = <
+&trans  &kp C_RESET  &trans  &trans  &trans  &trans          &trans  &trans  &trans  &trans  &kp C_RESET  &trans
+&trans  &trans       &trans  &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans       &trans
+&trans  &trans       &trans  &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans       &trans
+                             &trans  &trans          &trans          &trans  &trans
+            >;
+        };
+    };
+};
